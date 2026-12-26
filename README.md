@@ -16,7 +16,7 @@ A command-line AI coding agent built with Python and the OpenAI-compatible OpenR
 
 ## Requirements
 
-- Python 3.13 or newer
+- Python 3.10 or newer
 - An OpenRouter API key
 - [`uv`](https://docs.astral.sh/uv/) (recommended)
 
